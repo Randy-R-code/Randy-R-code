@@ -2,7 +2,7 @@
 
 **Fullstack TypeScript Developer**
 
-I build modern web and mobile applications with **TypeScript**, from full-stack products to developer tools.
+I design, build and ship **TypeScript** products end to end: web apps, mobile apps and a puzzle game, from backend to store release.
 
 ### 🚀 Projects
 
@@ -10,9 +10,15 @@ I build modern web and mobile applications with **TypeScript**, from full-stack 
 
 **[Flonexa](https://flonexa.app)** — Personalized Tennis & Formula 1 briefing with live events, results, standings, and AI-summarized news.
 
-**[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — Open-source React Native playground for exploring and testing real device capabilities.
+**[Kidarys](https://kidarys.com)** — Private daily coordination app between parents and the people who care for their children. Coming soon.
+
+### 🎮 Games
+
+**[As It Should Be](https://randy-code.dev/games/as-it-should-be)** — Deterministic puzzle game about preparing chain reactions, with 200 levels across 8 worlds. In closed testing on Google Play.
 
 ### 🧰 Open Source
+
+**[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — Open-source React Native playground for exploring and testing real device capabilities.
 
 **[RepoCheckup](https://github.com/Randy-R-code/repo-checkup)** — Zero-config CLI for checking JavaScript and TypeScript repository health.
 
@@ -20,7 +26,7 @@ I build modern web and mobile applications with **TypeScript**, from full-stack 
 
 ### 🛠️ Stack
 
-**TypeScript · React · Next.js · React Native · Expo · Node.js · PostgreSQL**
+**TypeScript · React · React Native · Expo · TanStack Start · Next.js · Convex · PostgreSQL**
 
 ### 🔗 Links & Contact
 
