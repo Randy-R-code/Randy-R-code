@@ -18,7 +18,7 @@ I design, build and ship **TypeScript** products end to end: web apps, mobile ap
 
 ### 🧰 Open Source
 
-**[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — Open-source React Native playground for exploring and testing real device capabilities.
+**[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — Open-source React Native playground with 13 interactive device probes. Available on [Google Play](https://play.google.com/store/apps/details?id=com.randycode.nativeprobe).
 
 **[RepoCheckup](https://github.com/Randy-R-code/repo-checkup)** — Zero-config CLI for checking JavaScript and TypeScript repository health.
 
