@@ -12,6 +12,8 @@ I design, build and ship **TypeScript** products end to end: web apps, mobile ap
 
 **[Kidarys](https://kidarys.com)** — Private daily coordination app between parents and the people who care for their children. Coming soon.
 
+**[Nymelya](https://nymelya.com)** — Audio stories for children: editorial catalogue, AI-generated personalised stories, narrations recorded by relatives, and a private family library. Coming soon.
+
 ### 🎮 Games
 
 **[As It Should Be](https://randy-code.dev/games/as-it-should-be)** — Deterministic puzzle game about preparing chain reactions, with 200 levels across 8 worlds. In closed testing on Google Play.
