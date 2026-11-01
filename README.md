@@ -8,15 +8,15 @@ I design, build and ship **TypeScript** products end to end: web apps, mobile ap
 
 **[Liflow](https://liflow.app)** — Private family timeline for preserving and sharing important memories.
 
-**[Flonexa](https://flonexa.app)** — Personalized Tennis & Formula 1 briefing with live events, results, standings, and AI-summarized news.
+**[Flonexa](https://flonexa.app)** — Personalized Tennis & Formula 1 briefing with live events, results, standings, and AI-summarized news. Available on [Google Play](https://play.google.com/store/apps/details?id=app.flonexa).
 
-**[Kidarys](https://kidarys.com)** — Private daily coordination app between parents and the people who care for their children. Coming soon.
+**[Kidarys](https://kidarys.com)** — Private daily coordination app between parents and the people who care for their children. Available on [Google Play](https://play.google.com/store/apps/details?id=com.kidarys).
 
 **[Nymelya](https://nymelya.com)** — Audio stories for children: editorial catalogue, AI-generated personalised stories, narrations recorded by relatives, and a private family library. Coming soon.
 
 ### 🎮 Games
 
-**[As It Should Be](https://randy-code.dev/games/as-it-should-be)** — Deterministic puzzle game about preparing chain reactions, with 200 levels across 8 worlds. In closed testing on Google Play.
+**[As It Should Be](https://randy-code.dev/games/as-it-should-be)** — Deterministic puzzle game about preparing chain reactions, with 200 levels across 8 worlds. Available on [Google Play](https://play.google.com/store/apps/details?id=com.randycode.asitshouldbe).
 
 ### 🧰 Open Source
 
