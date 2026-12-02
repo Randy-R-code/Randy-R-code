@@ -18,6 +18,8 @@ I design, build and ship **TypeScript** products end to end: web apps, mobile ap
 
 **[As It Should Be](https://randy-code.dev/games/as-it-should-be)** — Deterministic puzzle game about preparing chain reactions, with 200 levels across 8 worlds. Available on [Google Play](https://play.google.com/store/apps/details?id=com.randycode.asitshouldbe).
 
+**[Je Coinche !](https://randy-code.dev/games/je-coinche)** — Online multiplayer French coinche card game for mobile, powered by a deterministic game engine. Coming soon.
+
 ### 🧰 Open Source
 
 **[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — Open-source React Native playground with 13 interactive device probes. Available on [Google Play](https://play.google.com/store/apps/details?id=com.randycode.nativeprobe).
