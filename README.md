@@ -2,7 +2,9 @@
 
 **Fullstack TypeScript Developer**
 
-I design, build and ship **TypeScript** products end to end: web apps, mobile apps and a puzzle game, from backend to store release.
+I design, build and ship **TypeScript** products end to end: web apps, mobile apps and games, from backend to store release.
+
+Open to freelance / full-time opportunities.
 
 ### 🚀 Projects
 
@@ -12,7 +14,7 @@ I design, build and ship **TypeScript** products end to end: web apps, mobile ap
 
 **[Kidarys](https://kidarys.com)** — Private daily coordination app between parents and the people who care for their children. Available on [Google Play](https://play.google.com/store/apps/details?id=com.kidarys).
 
-**[Nymelya](https://nymelya.com)** — Audio stories for children: editorial catalogue, AI-generated personalised stories, narrations recorded by relatives, and a private family library. Available on [Google Play](https://play.google.com/store/apps/details?id=com.nymelya).
+**[Nymelya](https://nymelya.com)** — Audio stories for children: curated catalogue, AI-personalised stories and narrations recorded by relatives. Available on [Google Play](https://play.google.com/store/apps/details?id=com.nymelya).
 
 ### 🎮 Games
 
@@ -22,7 +24,7 @@ I design, build and ship **TypeScript** products end to end: web apps, mobile ap
 
 ### 🧰 Open Source
 
-**[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — Open-source React Native playground with 13 interactive device probes. Available on [Google Play](https://play.google.com/store/apps/details?id=com.randycode.nativeprobe).
+**[NativeProbe](https://github.com/Randy-R-code/nativeprobe)** — React Native playground with 13 interactive device probes. Available on [Google Play](https://play.google.com/store/apps/details?id=com.randycode.nativeprobe).
 
 **[RepoCheckup](https://github.com/Randy-R-code/repo-checkup)** — Zero-config CLI for checking JavaScript and TypeScript repository health.
 
